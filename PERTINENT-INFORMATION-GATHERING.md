@@ -17,7 +17,15 @@ https://fourweekmba.com/gaming-industry/
 
 4.youtube-https://youtu.be/WM7ugoJpj-s
 
-5.book- the physics of toys and games 
+5.youtube-https://youtu.be/5Etfs_pRCY0?si=d_k17MfVLfd9ukI5
+
+6.youtube-https://www.youtube.com/watch?v=Z9KL3-fKVVs&pp=ygUXY2FyIHJhY2luZyBnYW1lIHByb2plY3Q%3D
+
+7.youtube-https://youtu.be/lmh0Oq2B8Uw
+
+8.youtube-https://youtu.be/0RgMmUUVoE4?feature=shared
+
+9.book- the physics of toys and games 
         author-Robert Gardner
         Enslow publishers , inc.
 

@@ -28,7 +28,9 @@
 
 
 
-  # BILL OF MATERIALS  
+  # BILL OF MATERIALS (BOM)
+Bill of materials is list of all components needed for your design
+
 |Sl No|Part name/drawing|Name of the consumable|Specification|Qty|Fabrication process if needed|
 |-----|-----------------|----------------------|-------------|---|-----------------------------|
 |1|Base part |Acrylic sheet|||laser cutting and bending|
@@ -42,5 +44,5 @@
 |9|Battery|off the shelf (OTS) component|9v|1|-|
 |10|Resister|off the shelf (OTS) component|1k ohm|1|-|
 |11|switch|off the shelf (OTS) component|-|1|-|
-|12|wires|off the shelf (OTS) component||20|-|
+|12|wires|off the shelf (OTS) component|-|20|-|
 |13|Jumper wires|off the shelf (OTS) component|male-male|20|-|

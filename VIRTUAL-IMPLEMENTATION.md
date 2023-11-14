@@ -28,7 +28,7 @@
 
 
 
-    
+  # BILL OF MATERIALS  
 |Sl No|Part name/drawing|Name of the consumable|Specification|Qty|Fabrication process if needed|
 |-----|-----------------|----------------------|-------------|---|-----------------------------|
 |1|Base part |Acrylic sheet|||laser cutting and bending|
